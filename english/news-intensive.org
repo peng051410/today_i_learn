@@ -70,6 +70,9 @@ https://www.bing.com/dict/search?q=brain%20trust
 https://www.bing.com/dict/search?q=put%20on%20the%20map
 
 *** Mira Murati
+:PROPERTIES:
+:ID:       5E1C9D09-F7E3-4482-AB1B-D44F161EA404
+:END:
 https://en.wikipedia.org/wiki/Mira_Murati?useskin=vector
 
 *** exhaustion
@@ -1473,3 +1476,67 @@ https://www.dicts.cn/word.html?id=342832
 
 This air purifier removes dust and pollen.
 
+* [[https://www.youtube.com/watch?v=oIbtulZL74o][(2) 一周英语新闻精学（第36期）｜听新闻学英语｜词汇量暴涨｜英语读报｜美国新闻解读｜英语听力｜英文写作提升｜英语阅读｜时事英文｜单词轻松记｜精读英语新闻｜如何读懂英文新闻｜英语纠音｜真人美音朗读 - YouTube]]
+:PROPERTIES:
+:CAPTURED_ON: [2026-12-01 Tue 09:33]
+:END:
+
+** One
+1, The US Senate has begun deliberations over Trump's tax-cut bill, and Majority Leader John Thune believes the state and local tax deduction narrowly agreed upon by the House will have to change, according to his office. Elon Musk again complained about the legislation and he called the measure a "disgusting abomination" that would swell the "already gigantic budget deficit." *
+
+*** deduction
+https://www.dicts.cn/word.html?w=deduction
+
+The tax deduction saved us money.
+
+*** narrowly
+https://www.dicts.cn/word.html?w=narrowly
+
+He narrowly escaped the falling tree.
+
+*** abomination
+https://www.dicts.cn/word.html?w=abomination
+
+War is an abomination to humanity.
+
+*** gigantic
+https://www.dicts.cn/word.html?w=gigantic
+
+A gigantic wave crashed onto the shore.
+
+*** deficit
+https://www.dicts.cn/word.html?w=deficit
+
+The budget deficit has increased this year.
+
+** Two
+2. The acting head of FEMA - on the second day of hurricane season - told staff he "didn't realize" the U.S. had a hurricane season. The White House claimed David Richardson's remark was a joke. Hurricanes kill dozens of people and cost hundreds of millions of dollars annually across a swath of U.S. states every year. The storms have become increasingly more destructive and costly due to the effects of climate change. FEMA recently sharply reduced hurricane training and workshops for state and local emergency managers due to travel and speaking restrictions imposed on staff, according to prior Reuters reporting.
+
+*** acting
+https://www.dicts.cn/word.html?w=acting
+
+The acting CEO will manange the company until a permanent successor is found.
+
+*** FEMA
+https://en.wikipedia.org/w/index.php?title=Federal_Emergency_Management_Agency&useskin=vector
+
+*** costly
+https://www.dicts.cn/word.html?w=costly
+
+Buying a luxury car can be very costly.
+
+** Three
+3. Central banks have emerged as a driving force behind the record-breaking bull market for gold. And nobody expects them to stop. According to Goldman Sachs, central banks are acquiring about $8.5 billion of gold each month. The accumulation of the haven asset highlights the growing concern among some countries about overexposure to the dollar. And the rally in gold prices is only adding to the metal's appeal. Most of the buying is secret, but trade data indicates China accounts for a lot of the purchases, along with other unidentified buyers via Switzerland.
+
+*** driving force
+https://www.bing.com/dict/search?q=driving%20force
+
+*** haven
+https://www.dicts.cn/word.html?id=194329
+
+The forest was a safe haven for the lost hiker.
+
+*** appeal
+https://www.dicts.cn/word.html?w=appeal
+
+Her speech had great appeal.
