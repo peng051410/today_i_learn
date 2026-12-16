@@ -123,6 +123,9 @@ The Swedish Academy announced today that it had awarded this year's Nobel Prize 
 https://www.dicts.cn/dictword20181/html/10161a7632fce11daeca710ee78f6037.html?literature
 
 *** Swedish Academy
+:PROPERTIES:
+:ID:       6A722BF2-8066-40F2-A30E-3C8049B65787
+:END:
 https://en.wikipedia.org/wiki/Swedish_Academy?useskin=vector
 
 *** confront
@@ -1647,4 +1650,53 @@ https://www.dicts.cn/word.html?w=admit
 
 This ticket admits two people.
 
+* [[https://www.youtube.com/watch?v=_QE7USlcYOs][(1) 一周英语新闻精学（第39期）｜听新闻学英语｜词汇量暴涨｜英语读报｜美国新闻解读｜英语听力｜英文写作提升｜英语阅读｜时事英文｜单词轻松记｜精读英语新闻｜如何读懂英文新闻｜英语纠音｜真人美音朗读 - YouTube]]
+:PROPERTIES:
+:CAPTURED_ON: [2026-12-16 Wed 09:39]
+:END:
 
+** One
+1, The Computer-Science Bubble Is Bursting
+For years, young people seeking a lucrative career were urged to go all in on computer science. From 2005 to 2023, the number of comp-sci majors in the United States quadrupled. All of which makes the latest batch of numbers so startling. This year, enrollment grew by only 0.2 percent nationally, and at many programs, it appears to already be in decline, according to interviews with professors and department chairs. A recent Pew study found that Americans think software engineers will be most affected by generative AI. Artificial intelligence has proved to be even more valuable as a writer of computer code than as a writer of words. This means it is ideally suited to replacing the very type of person who built it.
+
+*** burst
+https://www.dicts.cn/word.html?w=burst
+
+The balloon burst with a loud noise.
+
+*** go all in
+https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD/go-all-in
+
+*** startling
+https://www.dicts.cn/word.html?w=startling
+
+The news came as a startling revelation.
+
+** Two
+2, Zohran Mamdani, a 33-year-old democratic socialist, won the Democratic Party's primary for mayor of New York City. Andrew Cuomo, a 67-year-old former governor of New York and Mr Mamdani's main rival in the primary, conceded defeat. Full results are expected to be announced on July 1st. Mr Cuomo may still run as an independent in November's mayoral election.
+
+*** concede
+https://www.dicts.cn/word.html?w=concede
+
+He had to concede that he was wrong.
+
+** Three
+3. Collectors have long been obsessed with the belongings of Princess Diana. In 2008, for example, a thin slice of cake served at her wedding to Prince Charles sold for $2,831 — and it probably would go for many times that price today. But Diana's big ticket items — such as her Lady Dior bag and the "caring dress" that she wore on hospital visits — aren't the only draw. Many collectors are especially interested in more intimate items that offer some insight into Diana as a person. A new auction this week is catering to that crowd, offering a collection of the princess' personal letters, birthday cards and holiday cards.
+
+*** obsess
+https://www.dicts.cn/word.html?w=obsess
+
+Don't obsess about things you cannot change.
+
+*** big ticket
+https://www.bing.com/dict/search?q=big%20ticket
+
+*** intimate
+https://www.dicts.cn/word.html?w=intimate
+
+They shared an intimate dinner by candlelight.
+
+*** cater
+https://www.dicts.cn/word.html?srcId=61136
+
+an LA bank catering to Asian businesses
